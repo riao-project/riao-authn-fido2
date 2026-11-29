@@ -286,7 +286,7 @@ export class Fido2Authentication<
 	}
 
 	public override async createPrincipal(
-		principal: Omit<TPrincipal, 'id' | 'create_timestamp'>
+		principal: Omit<TPrincipal, 'id' | 'created_at'>
 	): Promise<DatabaseRecordId> {
 		// Store principal data first
 		const principalId = await super.createPrincipal(principal);

@@ -19,7 +19,7 @@ describe('Authentication - FIDO2', () => {
 
 	// Helper to create unique test principals per test
 	async function createTestPrincipal(testName: string): Promise<Principal> {
-		const principal: Omit<Principal, 'id' | 'create_timestamp'> = {
+		const principal: Omit<Principal, 'id' | 'created_at'> = {
 			login: `${testName}@example.com`,
 			type: 'user',
 			name: testName,

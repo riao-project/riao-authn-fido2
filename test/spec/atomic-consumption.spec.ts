@@ -11,7 +11,7 @@ import {
 describe('Atomic FIDO2 authentication challenge consumption', () => {
 	const principal: Principal = {
 		id: '7', login: 'user@example.com', type: 'user', name: 'User',
-		create_timestamp: new Date(),
+		created_at: new Date(),
 	};
 	const response: AuthenticationResponseJSON = {
 		id: 'credential', rawId: 'credential', type: 'public-key',
