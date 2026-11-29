@@ -16,7 +16,7 @@ describe('FIDO2 challenge expiry', () => {
 		login: 'user@example.com',
 		type: 'user',
 		name: 'User',
-		create_timestamp: new Date(),
+		created_at: new Date(),
 	};
 
 	const response: AuthenticationResponseJSON = {

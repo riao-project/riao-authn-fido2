@@ -30,7 +30,7 @@ describe('FIDO2 authentication contract', () => {
 	let verifier: jasmine.Spy;
 	const principal: Principal = {
 		id: '7', login: 'user@example.com', type: 'user', name: 'User',
-		create_timestamp: new Date(),
+		created_at: new Date(),
 	};
 	const response: AuthenticationResponseJSON = {
 		id: 'Y3JlZGVudGlhbA', rawId: 'Y3JlZGVudGlhbA', type: 'public-key',

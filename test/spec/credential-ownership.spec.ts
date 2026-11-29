@@ -12,7 +12,7 @@ import {
 describe('FIDO2 credential ownership', () => {
 	const principal: Principal = {
 		id: '7', login: 'user@example.com', type: 'user', name: 'User',
-		create_timestamp: new Date(),
+		created_at: new Date(),
 	};
 	const response: AuthenticationResponseJSON = {
 		id: 'credential', rawId: 'credential', type: 'public-key',
